@@ -38,7 +38,7 @@ It includes the creation of a custom VPC network, subnet, firewall rules, and a 
 - HCL
 - Compute Engine
 - VPC Networking
-- Linux (Debian 12)
+- Linux 
 - Nginx
 
 ## Project Structure
